@@ -16,5 +16,5 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  call:
-    uses: ansible-collections/partner-certification-checker/.github/workflows/certification-reusable.yml@v6.0.0
+  certification:
+    uses: eco-ansible-content/collections-standards/.github/workflows/certification.yml@49c5370064753b62b01792f25473cf58b05b5d47
